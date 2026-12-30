@@ -1,0 +1,93 @@
+* {
+    margin: 0px;
+    padding: 0px;
+
+    font-size: 17px;
+}
+body {
+    background-image: url('img/i.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@keyframes divs {
+    from {
+        transform: translateY(500px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.login {
+    height: 420px;
+    animation: divs 4s  both;
+    backdrop-filter: blur(2px) ;
+    background: linear-gradient(
+        25deg,
+        rgb(255 255 255 / 0),
+        rgb(200 200 200 / 0.08),
+        rgb(255 255 255 / 0)
+    ); 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    
+}
+.login {
+    position: relative;
+}
+.login input {
+    margin: 50px;
+    padding: 2px;
+    border: 1px solid black;
+    border-radius: 9px;
+    outline: none;
+}
+
+.login label {
+    position: absolute;
+    top: 180px;
+    
+    color: black;
+    transition: .3s;
+}
+.login input:focus+label,
+.login input:valid+label {
+    top: 140px;
+    color: white;
+    background-color: black;
+    padding: 2px 7px;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.sub {
+    border: 2px solid #fff;
+    background-color: grey;
+    color: #000;
+    border-radius: 7px;
+    padding: 10px;
+    width: 40%;
+    height: auto;
+    cursor: pointer;
+    transition: all 0.25s ease;
+
+}
+
+.sub:hover {
+    background-color: rgb(255 255 255 / 100);
+    color: black;
+    border: 2px solid #000;
+    box-shadow: 0 4px 100px rgb(255 255 255 / 100);
+    border-color:#000 ;
+}
